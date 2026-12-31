@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk"><!-- MslLib = a folder with MSL 0.13.2.0's ModShardLauncher.dll and UndertaleModLib.dll -->
+  <PropertyGroup><TargetFramework>net6.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><AssemblyName>TileMarks</AssemblyName>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework><DebugType>none</DebugType><Deterministic>true</Deterministic><GenerateDependencyFile>false</GenerateDependencyFile><NoWarn>CA1416;MSB3277</NoWarn><NuGetAudit>false</NuGetAudit></PropertyGroup>
+  <ItemGroup><Reference Include="ModShardLauncher"><HintPath>$(MslLib)/ModShardLauncher.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UndertaleModLib"><HintPath>$(MslLib)/UndertaleModLib.dll</HintPath><Private>false</Private></Reference></ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+bin/
+obj/
+build/
+dist/
+__pycache__/
+# The game's own files must never end up here.
+*.win
+*.dat
+*.dll
+*.exe

@@ -1,0 +1,36 @@
+name: Bug report
+description: Something in Tile Marks doesn't work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: A screenshot helps a lot.
+    validations:
+      required: true
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Which mod loader do you use?
+      options: [ModShardLauncher (MSL), StoneForge]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Tile Marks version and Stoneshard version
+      placeholder: Tile Marks 0.1.0, Stoneshard 0.9.4.25-vm
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Your other mods, in the order your loader lists them
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Error text or log
+      description: "StoneForge: dotnet\\msl-patch.log in the Stoneshard folder. MSL: the newest file in its logs folder."
